@@ -82,6 +82,7 @@ Q(next) = {Q[2:0], sin}
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
+<img width="1533" height="770" alt="image" src="https://github.com/user-attachments/assets/7e36f721-34dc-4924-b94c-bb6343230626" />
 
 
 
